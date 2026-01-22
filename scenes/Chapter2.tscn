@@ -1,0 +1,185 @@
+[gd_scene load_steps=4 format=3 uid="uid://bblwrbo4636rn"]
+
+[ext_resource type="Script" uid="uid://b0wqkjkdetd3c" path="res://scripts/Chapter2Manager.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://qf3kjtr0fvk5" path="res://assets/bg/restorant.jpg" id="2_bg_restorant"]
+[ext_resource type="Texture2D" uid="uid://bwnt0dhxhmf6t" path="res://assets/heimlich0.png" id="3_heimlich0"]
+[ext_resource type="StyleBox" uid="uid://bluebtnstyleuid" path="res://assets/blue_button_style.tres" id="4_blue_btn_style"]
+
+[node name="Chapter2" type="Node2D"]
+script = ExtResource("1_script")
+
+[node name="Background" type="TextureRect" parent="."]
+offset_right = 1289.0
+offset_bottom = 727.0
+texture = ExtResource("2_bg_restorant")
+expand_mode = 1
+
+[node name="PatientSprite" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(706, 456)
+texture = ExtResource("3_heimlich0")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="QTEButton" type="Button" parent="UI"]
+visible = false
+custom_minimum_size = Vector2(350, 80)
+offset_right = 350.0
+offset_bottom = 80.0
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = ExtResource("4_blue_btn_style")
+theme_override_styles/hover = ExtResource("4_blue_btn_style")
+theme_override_styles/pressed = ExtResource("4_blue_btn_style")
+text = "ÖKSÜRMEYE TEŞVIK ET!"
+
+[node name="IntroPanel" type="Panel" parent="UI"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 4.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="StoryLabel" type="Label" parent="UI/IntroPanel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -100.0
+offset_right = 300.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 24
+text = "Restoranda keyifli bir akşam yemeği yiyorsun. 
+Aniden arka masadan boğulma sesleri gelmeye başlıyor..."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="InvestigateButton" type="Button" parent="UI/IntroPanel"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -100.0
+offset_top = -200.0
+offset_right = 100.0
+offset_bottom = -150.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = ExtResource("4_blue_btn_style")
+theme_override_styles/hover = ExtResource("4_blue_btn_style")
+theme_override_styles/pressed = ExtResource("4_blue_btn_style")
+text = "Sese Bak"
+
+[node name="TimerLabel" type="Label" parent="UI"]
+offset_left = 50.0
+offset_top = 50.0
+offset_right = 200.0
+offset_bottom = 100.0
+theme_override_font_sizes/font_size = 32
+text = "Süre: 30.0"
+
+[node name="FeedbackLabel" type="Label" parent="UI"]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -300.0
+offset_top = 100.0
+offset_right = 300.0
+offset_bottom = 150.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 28
+text = "Durum Değerlendiriliyor..."
+horizontal_alignment = 1
+
+[node name="ButtonsContainer" type="HBoxContainer" parent="UI"]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -250.0
+offset_top = -150.0
+offset_right = 250.0
+offset_bottom = -50.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 20
+
+[node name="HeimlichButton" type="Button" parent="UI/ButtonsContainer"]
+custom_minimum_size = Vector2(220, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = ExtResource("4_blue_btn_style")
+theme_override_styles/hover = ExtResource("4_blue_btn_style")
+theme_override_styles/pressed = ExtResource("4_blue_btn_style")
+text = "Heimlich Manevrası"
+
+[node name="WaterButton" type="Button" parent="UI/ButtonsContainer"]
+custom_minimum_size = Vector2(220, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = ExtResource("4_blue_btn_style")
+theme_override_styles/hover = ExtResource("4_blue_btn_style")
+theme_override_styles/pressed = ExtResource("4_blue_btn_style")
+text = "Su İçir"
+
+[node name="BackSlapButton" type="Button" parent="UI/ButtonsContainer"]
+custom_minimum_size = Vector2(220, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = ExtResource("4_blue_btn_style")
+theme_override_styles/hover = ExtResource("4_blue_btn_style")
+theme_override_styles/pressed = ExtResource("4_blue_btn_style")
+text = "Sırtına Vur"
+
+[node name="RhythmContainer" type="Panel" parent="UI"]
+visible = false
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -150.0
+offset_top = -200.0
+offset_right = -50.0
+offset_bottom = 200.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="TargetZone" type="ColorRect" parent="UI/RhythmContainer"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 50.0
+offset_bottom = 70.0
+grow_horizontal = 2
+color = Color(1, 1, 0, 0.490196)
+
+[node name="Label" type="Label" parent="UI/RhythmContainer"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = -30.0
+offset_right = 20.0
+offset_bottom = -7.0
+grow_horizontal = 2
+text = "RITIM"
+
+[connection signal="pressed" from="UI/QTEButton" to="." method="_on_qte_cough_pressed"]
+[connection signal="pressed" from="UI/IntroPanel/InvestigateButton" to="." method="_on_intro_investigate_pressed"]
+[connection signal="pressed" from="UI/ButtonsContainer/HeimlichButton" to="." method="_on_heimlich_pressed"]
+[connection signal="pressed" from="UI/ButtonsContainer/WaterButton" to="." method="_on_water_pressed"]
+[connection signal="pressed" from="UI/ButtonsContainer/BackSlapButton" to="." method="_on_back_slap_pressed"]

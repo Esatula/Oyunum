@@ -1,0 +1,120 @@
+[gd_scene load_steps=18 format=3 uid="uid://d0cdpprosuos2"]
+
+[ext_resource type="Script" uid="uid://b4ekbjoa0a5pm" path="res://scripts/TreatmentManager.gd" id="1_tm"]
+[ext_resource type="Texture2D" uid="uid://dfv6t4itx4n2k" path="res://assets/bg/metro station.jpg" id="2_bg"]
+[ext_resource type="Texture2D" uid="uid://fx88wiq186x3" path="res://assets/yaralı-adam.png" id="3_l32pt"]
+[ext_resource type="Script" uid="uid://gn4ssd11fkd8" path="res://scripts/DraggableItem.gd" id="4_item"]
+[ext_resource type="Texture2D" uid="uid://cdrpnkacvkuxm" path="res://assets/jel.png" id="5_af2go"]
+[ext_resource type="Texture2D" uid="uid://c4a0qhs7247jm" path="res://assets/merhem.png" id="6_eth5q"]
+[ext_resource type="Texture2D" uid="uid://6ohj4c7kirpo" path="res://assets/bandaj.png" id="7_48t0y"]
+[ext_resource type="Shader" uid="uid://b45hpmrn8qvnd" path="res://assets/mask_shader.gdshader" id="8_shader"]
+[ext_resource type="PackedScene" uid="uid://b4y1k2j4l5m6n" path="res://scenes/UI.tscn" id="8_ui"]
+[ext_resource type="Texture2D" uid="uid://bqh5fxk6y18wl" path="res://assets/kol/kol.png" id="10_base_tex"]
+[ext_resource type="Texture2D" uid="uid://d3uni0u1qgeuq" path="res://assets/kol/kol-jel.png" id="11_jel_tex"]
+[ext_resource type="Texture2D" uid="uid://ceu3wh0g7ybp4" path="res://assets/kol/kol-krem.png" id="12_krem_tex"]
+[ext_resource type="Texture2D" uid="uid://dybatnclcu2x1" path="res://assets/kol/kol-bandaj.png" id="13_bandaj_tex"]
+[ext_resource type="Texture2D" uid="uid://828quhw6ig5u" path="res://assets/adam_bandajlı.png" id="14_full_bandaged"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_mask"]
+resource_local_to_scene = true
+render_priority = 0
+shader = ExtResource("8_shader")
+
+[sub_resource type="RectangleShape2D" id="Rect_Drop"]
+size = Vector2(400, 400)
+
+[sub_resource type="RectangleShape2D" id="Rect_Item"]
+size = Vector2(100, 100)
+
+[node name="Treatment" type="Node2D"]
+script = ExtResource("1_tm")
+tex_cleaned = ExtResource("11_jel_tex")
+tex_creamed = ExtResource("12_krem_tex")
+tex_bandaged = ExtResource("13_bandaj_tex")
+tex_full_bandaged = ExtResource("14_full_bandaged")
+
+[node name="Background" type="TextureRect" parent="."]
+offset_right = 1280.0
+offset_bottom = 720.0
+texture = ExtResource("2_bg")
+expand_mode = 1
+
+[node name="InjuredPerson" type="Sprite2D" parent="."]
+position = Vector2(586, 443)
+texture = ExtResource("3_l32pt")
+
+[node name="ArmBase" type="Sprite2D" parent="."]
+position = Vector2(586, 443)
+texture = ExtResource("10_base_tex")
+
+[node name="InjuredOverlay" type="Sprite2D" parent="."]
+material = SubResource("ShaderMaterial_mask")
+position = Vector2(586, 443)
+texture = ExtResource("11_jel_tex")
+
+[node name="MaskViewport" type="SubViewport" parent="."]
+transparent_bg = true
+size = Vector2i(1280, 720)
+render_target_update_mode = 4
+
+[node name="Camera2D" type="Camera2D" parent="MaskViewport"]
+anchor_mode = 0
+
+[node name="DropZone" type="Area2D" parent="."]
+position = Vector2(640, 400)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DropZone"]
+position = Vector2(-53, 38)
+shape = SubResource("Rect_Drop")
+
+[node name="ItemsContainer" type="Node2D" parent="."]
+
+[node name="Gel" type="Area2D" parent="ItemsContainer"]
+position = Vector2(1100, 200)
+script = ExtResource("4_item")
+
+[node name="Sprite2D" type="Sprite2D" parent="ItemsContainer/Gel"]
+modulate = Color(0.2, 0.8, 1, 1)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("5_af2go")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ItemsContainer/Gel"]
+shape = SubResource("Rect_Item")
+
+[node name="Cream" type="Area2D" parent="ItemsContainer"]
+position = Vector2(1100, 350)
+script = ExtResource("4_item")
+
+[node name="Sprite2D" type="Sprite2D" parent="ItemsContainer/Cream"]
+modulate = Color(1, 1, 0.8, 1)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("6_eth5q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ItemsContainer/Cream"]
+shape = SubResource("Rect_Item")
+
+[node name="Bandage" type="Area2D" parent="ItemsContainer"]
+position = Vector2(1100, 500)
+script = ExtResource("4_item")
+
+[node name="Sprite2D" type="Sprite2D" parent="ItemsContainer/Bandage"]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("7_48t0y")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ItemsContainer/Bandage"]
+shape = SubResource("Rect_Item")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="UI" parent="CanvasLayer" instance=ExtResource("8_ui")]
+
+[node name="InstructionLabel" type="Label" parent="CanvasLayer"]
+offset_left = 65.0
+offset_top = 50.0
+offset_right = 1200.0
+offset_bottom = 120.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 24
+text = "Yükleniyor..."
+horizontal_alignment = 1
