@@ -1,0 +1,530 @@
+[gd_scene load_steps=5 format=3 uid="uid://b1mw7dqngj7tf"]
+
+[ext_resource type="Script" uid="uid://vuf2dxtaeckr" path="res://scripts/Chapter3Manager.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://wvv00soxfues" path="res://assets/chapter3/ks2.png" id="2_nru0p"]
+[ext_resource type="StyleBox" path="res://assets/blue_button_style.tres" id="4_btn_style"]
+[ext_resource type="Texture2D" uid="uid://b1a7dohlbiiod" path="res://assets/chapter3/mobile-phone.png" id="5_phone_icon"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_circle"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0, 1, 0, 1)
+corner_radius_top_left = 40
+corner_radius_top_right = 40
+corner_radius_bottom_right = 40
+corner_radius_bottom_left = 40
+
+[node name="Chapter3" type="Node2D"]
+script = ExtResource("1_script")
+
+[node name="Background" type="TextureRect" parent="."]
+offset_right = 1280.0
+offset_bottom = 720.0
+texture = ExtResource("2_nru0p")
+expand_mode = 1
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="IntroPanel" type="Panel" parent="UI"]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="UI/IntroPanel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -100.0
+offset_right = 300.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 28
+text = "TRAFİK KAZASI ACİL MÜDAHALE
+BÖLÜM 3
+Hazır mısın?"
+horizontal_alignment = 1
+
+[node name="StartButton" type="Button" parent="UI/IntroPanel"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -100.0
+offset_top = -200.0
+offset_right = 100.0
+offset_bottom = -140.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/normal = ExtResource("4_btn_style")
+text = "BAŞLA"
+
+[node name="HUD" type="Control" parent="UI"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="HealthLabel" type="Label" parent="UI/HUD"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 200.0
+offset_bottom = 50.0
+theme_override_font_sizes/font_size = 24
+text = "Sağlık: 100"
+
+[node name="TimerLabel" type="Label" parent="UI/HUD"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -200.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = 50.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 24
+text = "Süre: 60"
+horizontal_alignment = 2
+
+[node name="FeedbackLabel" type="Label" parent="UI/HUD"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -400.0
+offset_top = 80.0
+offset_right = 400.0
+offset_bottom = 120.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 28
+text = "FEEDBACK MESAJI"
+horizontal_alignment = 1
+
+[node name="PhoneButton" type="Button" parent="UI/HUD"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -127.0
+offset_top = 24.0
+offset_right = 53.0
+offset_bottom = 250.0
+grow_horizontal = 0
+icon = ExtResource("5_phone_icon")
+flat = true
+expand_icon = true
+
+[node name="PhonePanel" type="Panel" parent="UI"]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -250.0
+offset_right = 200.0
+offset_bottom = 250.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DialDisplay" type="ColorRect" parent="UI/PhonePanel"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -150.0
+offset_top = 20.0
+offset_right = 150.0
+offset_bottom = 80.0
+grow_horizontal = 2
+color = Color(0.1, 0.1, 0.1, 1)
+
+[node name="Label" type="Label" parent="UI/PhonePanel/DialDisplay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 32
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Numpad" type="GridContainer" parent="UI/PhonePanel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -120.0
+offset_top = -100.0
+offset_right = 120.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 3
+
+[node name="Btn1" type="Button" parent="UI/PhonePanel/Numpad"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+text = "1"
+
+[node name="Btn2" type="Button" parent="UI/PhonePanel/Numpad"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+text = "2"
+
+[node name="Btn3" type="Button" parent="UI/PhonePanel/Numpad"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+text = "3"
+
+[node name="Btn4" type="Button" parent="UI/PhonePanel/Numpad"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+text = "4"
+
+[node name="Btn5" type="Button" parent="UI/PhonePanel/Numpad"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+text = "5"
+
+[node name="Btn6" type="Button" parent="UI/PhonePanel/Numpad"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+text = "6"
+
+[node name="Btn7" type="Button" parent="UI/PhonePanel/Numpad"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+text = "7"
+
+[node name="Btn8" type="Button" parent="UI/PhonePanel/Numpad"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+text = "8"
+
+[node name="Btn9" type="Button" parent="UI/PhonePanel/Numpad"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+text = "9"
+
+[node name="BtnDel" type="Button" parent="UI/PhonePanel/Numpad"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+text = "SIL"
+
+[node name="Btn0" type="Button" parent="UI/PhonePanel/Numpad"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+text = "0"
+
+[node name="QuestionPanel" type="Panel" parent="UI/PhonePanel"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="UI/PhonePanel/QuestionPanel"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 20.0
+offset_bottom = 100.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 20
+text = "SORU GELSIN"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Answers" type="VBoxContainer" parent="UI/PhonePanel/QuestionPanel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.0
+offset_top = -50.0
+offset_right = 150.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 15
+
+[node name="Ans1" type="Button" parent="UI/PhonePanel/QuestionPanel/Answers"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/normal = ExtResource("4_btn_style")
+text = "Cevap 1"
+
+[node name="Ans2" type="Button" parent="UI/PhonePanel/QuestionPanel/Answers"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/normal = ExtResource("4_btn_style")
+text = "Cevap 2"
+
+[node name="Ans3" type="Button" parent="UI/PhonePanel/QuestionPanel/Answers"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/normal = ExtResource("4_btn_style")
+text = "Cevap 3"
+
+[node name="ExtractionPanel" type="Control" parent="UI"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ActionButtons" type="HBoxContainer" parent="UI/ExtractionPanel"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -400.0
+offset_top = -120.0
+offset_right = 400.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="CPRPanel" type="Control" parent="UI"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="RhythmContainer" type="Control" parent="UI/CPRPanel"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -150.0
+offset_bottom = -50.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="CPRFeedback" type="Label" parent="UI/CPRPanel/RhythmContainer"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -250.0
+offset_top = 10.0
+offset_right = -20.0
+offset_bottom = 40.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_font_sizes/font_size = 20
+text = ""
+horizontal_alignment = 2
+
+[node name="TrackLine" type="ColorRect" parent="UI/CPRPanel/RhythmContainer"]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -2.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 1, 1, 0.5)
+
+[node name="TargetZone" type="Panel" parent="UI/CPRPanel/RhythmContainer"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -40.0
+offset_right = 40.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_circle")
+
+[node name="Label" type="Label" parent="UI/CPRPanel/RhythmContainer/TargetZone"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "SPACE"
+horizontal_alignment = 1
+
+[node name="Interactables" type="Node2D" parent="."]
+
+[node name="NeckArea" type="TextureButton" parent="Interactables"]
+offset_left = 644.0
+offset_top = 245.0
+offset_right = 712.0
+offset_bottom = 305.0
+mouse_default_cursor_shape = 2
+
+[node name="ColorRect" type="ColorRect" parent="Interactables/NeckArea"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 0, 0, 0.3)
+
+[node name="Label" type="Label" parent="Interactables/NeckArea"]
+layout_mode = 0
+offset_top = -20.0
+offset_right = 40.0
+text = "Boyun"
+
+[node name="SeatbeltArea" type="TextureButton" parent="Interactables"]
+offset_left = 666.0
+offset_top = 478.0
+offset_right = 833.0
+offset_bottom = 528.0
+mouse_default_cursor_shape = 2
+
+[node name="ColorRect" type="ColorRect" parent="Interactables/SeatbeltArea"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 19.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 1, 0, 0.3)
+
+[node name="Label" type="Label" parent="Interactables/SeatbeltArea"]
+layout_mode = 0
+offset_top = -20.0
+offset_right = 40.0
+text = "Kemer"
+
+[node name="BodyArea" type="TextureButton" parent="Interactables"]
+offset_left = 638.0
+offset_top = 311.0
+offset_right = 885.0
+offset_bottom = 464.0
+mouse_default_cursor_shape = 2
+
+[node name="ColorRect" type="ColorRect" parent="Interactables/BodyArea"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 1.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 1, 0.3)
+
+[node name="Label" type="Label" parent="Interactables/BodyArea"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -33.5
+offset_top = -23.0
+offset_right = 33.5
+grow_horizontal = 2
+grow_vertical = 0
+text = "ÇEK (Tıkla)"
+
+[node name="DoorArea" type="TextureButton" parent="Interactables"]
+offset_left = 601.0
+offset_top = 243.0
+offset_right = 736.0
+offset_bottom = 504.0
+mouse_default_cursor_shape = 2
+
+[node name="ColorRect" type="ColorRect" parent="Interactables/DoorArea"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 1, 0.3)
+
+[node name="Label" type="Label" parent="Interactables/DoorArea"]
+layout_mode = 0
+offset_top = -20.0
+offset_right = 40.0
+text = "KAPIYI AÇ"
+
+[connection signal="pressed" from="UI/IntroPanel/StartButton" to="." method="_on_intro_start_pressed"]
+[connection signal="pressed" from="UI/HUD/PhoneButton" to="." method="_on_hud_phone_pressed"]
+[connection signal="pressed" from="UI/PhonePanel/Numpad/Btn1" to="." method="_on_numpad_pressed" binds= ["1"]]
+[connection signal="pressed" from="UI/PhonePanel/Numpad/Btn2" to="." method="_on_numpad_pressed" binds= ["2"]]
+[connection signal="pressed" from="UI/PhonePanel/Numpad/Btn3" to="." method="_on_numpad_pressed" binds= ["3"]]
+[connection signal="pressed" from="UI/PhonePanel/Numpad/Btn4" to="." method="_on_numpad_pressed" binds= ["4"]]
+[connection signal="pressed" from="UI/PhonePanel/Numpad/Btn5" to="." method="_on_numpad_pressed" binds= ["5"]]
+[connection signal="pressed" from="UI/PhonePanel/Numpad/Btn6" to="." method="_on_numpad_pressed" binds= ["6"]]
+[connection signal="pressed" from="UI/PhonePanel/Numpad/Btn7" to="." method="_on_numpad_pressed" binds= ["7"]]
+[connection signal="pressed" from="UI/PhonePanel/Numpad/Btn8" to="." method="_on_numpad_pressed" binds= ["8"]]
+[connection signal="pressed" from="UI/PhonePanel/Numpad/Btn9" to="." method="_on_numpad_pressed" binds= ["9"]]
+[connection signal="pressed" from="UI/PhonePanel/Numpad/BtnDel" to="." method="_on_call_delete_pressed"]
+[connection signal="pressed" from="UI/PhonePanel/Numpad/Btn0" to="." method="_on_numpad_pressed" binds= ["0"]]
+[connection signal="pressed" from="Interactables/NeckArea" to="." method="_on_neck_clicked"]
+[connection signal="pressed" from="Interactables/SeatbeltArea" to="." method="_on_seatbelt_clicked"]
+[connection signal="button_down" from="Interactables/BodyArea" to="." method="_on_body_pressed"]
+[connection signal="button_up" from="Interactables/BodyArea" to="." method="_on_body_released"]
+[connection signal="pressed" from="Interactables/DoorArea" to="." method="_on_door_clicked"]
+
+

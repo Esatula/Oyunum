@@ -51,6 +51,8 @@ func complete_level(stars: int, feedback: Array):
 		map_key = "chapter_1"
 	elif "Chapter2.tscn" in last_level_scene:
 		map_key = "chapter_2"
+	elif "Chapter3.tscn" in last_level_scene:
+		map_key = "chapter_3"
 		
 	if map_key != "unknown":
 		SaveManager.save_level_stars(map_key, stars)

@@ -123,10 +123,23 @@ func process_rhythm_game(delta):
 			active_notes.erase(note)
 
 func spawn_note():
-	var note = ColorRect.new()
-	note.color = Color(0, 1, 0) # Green note
-	note.custom_minimum_size = Vector2(50, 20)
-	note.size = Vector2(50, 20)
+	# Create Styled Note
+	var note = Panel.new()
+	var style = StyleBoxFlat.new()
+	style.bg_color = Color(0.2, 0.9, 0.2) # Bright Green
+	style.corner_radius_top_left = 5
+	style.corner_radius_top_right = 5
+	style.corner_radius_bottom_right = 5
+	style.corner_radius_bottom_left = 5
+	style.border_width_left = 1
+	style.border_width_top = 1
+	style.border_width_right = 1
+	style.border_width_bottom = 1
+	style.border_color = Color(1, 1, 1)
+	note.add_theme_stylebox_override("panel", style)
+	
+	note.custom_minimum_size = Vector2(80, 25)
+	note.size = Vector2(80, 25)
 	
 	rhythm_container.add_child(note)
 	# Start from bottom of container (Container Height is 400)

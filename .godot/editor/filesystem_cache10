@@ -1,11 +1,13 @@
 63f7b34db8d8cdea90c76aacccf841ec
-::res://::1769033194
+::res://::1769170493
 Yeni Metin Belgesi.txt::TextFile::-1::1768571798::0::1::::<><><>0<>0<><>::
-::res://assets/::1768617456
+::res://assets/::1769159967
 adam_bandajlı.png::CompressedTexture2D::2374003335200416216::1768571799::1768571799::1::::<><><>0<>0<>bf779f767048f55665068e1720b1f077<>res://.godot/imported/adam_bandajlı.png-43a7f65015c1f215c52ef9661c84abc5.ctex::
 bandaj.png::CompressedTexture2D::2205198060164744624::1768571799::1768571799::1::::<><><>0<>0<>8c3bb3d4cb53ffc15b156ed3a3de18a5<>res://.godot/imported/bandaj.png-4b03cd0d4ade32121ae244839b9bd849.ctex::
 blue_button_style.tres::StyleBoxTexture::-1::1768609723::0::1::::<><><>0<>0<><>::
-brush.tres::GradientTexture2D::6184214361116348861::1768617456::0::1::::<><><>0<>0<><>::
+brush.tres::GradientTexture2D::6184214361116348861::1769130159::0::1::::<><><>0<>0<><>::
+circle.png::CompressedTexture2D::5956767368718252010::1769159694::1769159966::1::::<><><>0<>0<>1d23f7b951bdcb75265cc504f3481188<>res://.godot/imported/circle.png-6efbe600b7e2418cd5091089237d13c1.ctex::
+dialing.png::CompressedTexture2D::938819204679657464::1769134316::1769159967::1::::<><><>0<>0<>00ed248c0b747d57eb44f35e07d5f2fd<>res://.godot/imported/dialing.png-a32c21944daa1fa0c7f6668499aa4a41.ctex::
 heimlich0.png::CompressedTexture2D::3958610591681304757::1768574994::1768575072::1::::<><><>0<>0<>e8863e3fcb7c2c10d3b827db6e8e0c84<>res://.godot/imported/heimlich0.png-ebd22a52bb9676ca2882a0c0aa7212d1.ctex::
 heimlich1.png::CompressedTexture2D::1465401856964693668::1768574988::1768575072::1::::<><><>0<>0<>41e84b5acb6d627985715a5991981395<>res://.godot/imported/heimlich1.png-e389510d3e4a710e682dcf616ed06960.ctex::
 heimlich2.png::CompressedTexture2D::304703933109286666::1768574991::1768575072::1::::<><><>0<>0<>e1f764a461a577a391069866756f52d7<>res://.godot/imported/heimlich2.png-65e583af55424ed2c970d4e327852b75.ctex::
@@ -16,6 +18,7 @@ mask_shader.gdshader::Shader::4484280944853062145::1768616484::0::1::::<><><>0<>
 mavi_buton.png::CompressedTexture2D::297403489297093787::1768609085::1768609811::1::::<><><>0<>0<>02aa7dcaf803491644dc7f40a66261a9<>res://.godot/imported/mavi_buton.png-6f882039e93d138bbc94d308ae508e61.ctex::
 merhem.png::CompressedTexture2D::6809864727371903446::1768571799::1768571799::1::::<><><>0<>0<>87271b112023382ade35d966235c43b6<>res://.godot/imported/merhem.png-d64a3e35f87997669f2b322b583e7978.ctex::
 red_button_style.tres::StyleBoxTexture::-1::1768609721::0::1::::<><><>0<>0<><>::
+spacebar.png::CompressedTexture2D::2662668160403476279::1769159785::1769159966::1::::<><><>0<>0<>ab19eef29858ea0cd47675ddab12ddf1<>res://.godot/imported/spacebar.png-bc4d930dc8fa49777de3a1413a9e48b6.ctex::
 star.png::CompressedTexture2D::6858821639513959414::1768577545::1768581049::1::::<><><>0<>0<>5676c5ebd75db173fcde977b78ecd1c3<>res://.godot/imported/star.png-db40ec76fb3fd808480ce0481255e27b.ctex::
 yaralı-adam.png::CompressedTexture2D/CompressedTexture2D::400488667128875342::1768571799::1768571799::1::::<><><>0<>0<>18782032997d3543389cc861228d57aa<>res://.godot/imported/yaralı-adam.png-351a9c4ea44b450480e2f53a53aca50a.ctex::
 yarali_adam.png::CompressedTexture2D/CompressedTexture2D::4547614675868430125::1768571799::1768571799::1::::<><><>0<>0<>8dfa44689b6925e8fba4282b38d78fa4<>res://.godot/imported/yarali_adam.png-8a2ad8413123324b713faa9ea3145c3f.ctex::
@@ -24,6 +27,18 @@ bölüm-ekranı.png::CompressedTexture2D::8481797706239011457::1768610099::17686
 menu6.png::CompressedTexture2D::7460582929190964169::1768571799::1768571799::1::::<><><>0<>0<>5e729bc755711acbd5d0d066bcbf86d2<>res://.godot/imported/menu6.png-247b57ea7cf12df9370a982e02169ad1.ctex::
 metro station.jpg::CompressedTexture2D/CompressedTexture2D::7555475895395427852::1768571799::1768571799::1::::<><><>0<>0<>75d3cd7cfa3a75579cbbed91bb80e4fd<>res://.godot/imported/metro station.jpg-9123887020a537a63286e43ae67daf33.ctex::
 restorant.jpg::CompressedTexture2D::1135061823582793950::1768575197::1768575214::1::::<><><>0<>0<>c29eea379834067b689ceddcdc6fece5<>res://.godot/imported/restorant.jpg-61f3f42eb8847e527395c95f152ba71d.ctex::
+::res://assets/chapter3/::1769158528
+kalp-atis.mp3::AudioStreamMP3::4476828713302286160::1769157308::1769157799::1::::<><><>0<>0<>99be3ec42c9d919d5d4d5a024e1805f7<>res://.godot/imported/kalp-atis.mp3-eb08f28e4ec2e797d246bf44cdcf7a39.mp3str::
+kalpmasajı.mp3::AudioStreamMP3::4649046700750420084::1769157739::1769157799::1::::<><><>0<>0<>7e3eb06a2ee1f6f374eefc0dadd9b371<>res://.godot/imported/kalpmasajı.mp3-d96e14917eaaade4a9062feeafabff14.mp3str::
+kapı-ac.mp3::AudioStreamMP3::6152743932621562502::1769157926::1769158528::1::::<><><>0<>0<>edfbe40da5c3a464e6529e84ea021c9f<>res://.godot/imported/kapı-ac.mp3-6855c226e5164cebb1e82d5e6a40ecbc.mp3str::
+kemer.mp3::AudioStreamMP3::1849856206358444310::1769157464::1769157799::1::::<><><>0<>0<>a158ac257e912bb9776dcdb3e0d347dc<>res://.godot/imported/kemer.mp3-f66fda739c8ebe6159dc1851eeda8b38.mp3str::
+ks1.png::CompressedTexture2D::2983884936971843196::1769051320::1769134556::1::::<><><>0<>0<>7907c3c66c6bd8a99b4927b8424bb978<>res://.godot/imported/ks1.png-13332f2b747aa98ac087b1d8fb4e5b9c.ctex::
+ks2.png::CompressedTexture2D::1588827536124970434::1769051449::1769134556::1::::<><><>0<>0<>5012cbda9f8effdf22e3ef68914c5936<>res://.godot/imported/ks2.png-b74c8d024ca0bfd2893f187d8a10abea.ctex::
+ks3.png::CompressedTexture2D::1613431347387871215::1769051756::1769134556::1::::<><><>0<>0<>2de57721ccd523394a2bf97a9e24f048<>res://.godot/imported/ks3.png-48151df6fac6ec4f30aa0a6ca4780a18.ctex::
+ks4-kalpmasajı-hit.png::CompressedTexture2D::1135191844269600624::1769157213::1769158528::1::::<><><>0<>0<>467a98f7c62b3c36318b2b4c81fa9bbf<>res://.godot/imported/ks4-kalpmasajı-hit.png-179743b62f1b9c7078abbfe96d276198.ctex::
+ks4-kalpmasajı.png::CompressedTexture2D::8781343383589186213::1769156751::1769158528::1::::<><><>0<>0<>37fc9ecdc56ed551f8a475afc815339e<>res://.godot/imported/ks4-kalpmasajı.png-5308fced35ba9e5abf7463f260ad68f2.ctex::
+ks4.png::CompressedTexture2D::354318510121088074::1769133927::1769134557::1::::<><><>0<>0<>5e7ec1eca9c8abb90e887b6bd0141d8a<>res://.godot/imported/ks4.png-39ae567a547667ef30680303f7219c11.ctex::
+mobile-phone.png::CompressedTexture2D::4213279666074167663::1769133957::1769134556::1::::<><><>0<>0<>c726bdbf761f9dc84e52505e3356234d<>res://.godot/imported/mobile-phone.png-bb93a976b53c5a02291be09335d8d469.ctex::
 ::res://assets/kol/::1768614947
 kol-bandaj.png::CompressedTexture2D::8845893292626774324::1768614759::1768614947::1::::<><><>0<>0<>4b52bf722f5ca0ae76c14bebfbe6ccd4<>res://.godot/imported/kol-bandaj.png-b28fcb0de73f449d91937997aa86764f.ctex::
 kol-jel.png::CompressedTexture2D::9166642180465394104::1768614754::1768614946::1::::<><><>0<>0<>452f70e9d608b9c28420472ea6feb5b9<>res://.godot/imported/kol-jel.png-1d826ba6e294ed0e6719cb9f5444319f.ctex::
@@ -35,20 +50,22 @@ bandaj2.mp3::AudioStreamMP3::917634186074322499::1768571799::1768571799::1::::<>
 jel.mp3::AudioStreamMP3::7407851699712217066::1768571799::1768571799::1::::<><><>0<>0<>055056112f72f9bb83ac9533acb687fa<>res://.godot/imported/jel.mp3-04b3e23e9022420df2d03639a8de422a.mp3str::
 krem1.mp3::AudioStreamMP3::1711073354452793430::1768571799::1768571799::1::::<><><>0<>0<>c4dee9fdbec9125a951fcaaf406575cc<>res://.godot/imported/krem1.mp3-5c96b5adba5c4ca6e918a0f266e9ba3f.mp3str::
 tıklama.mp3::AudioStreamMP3::3203424629077780914::1768571799::1768571799::1::::<><><>0<>0<>610ce285e543d2a2bd965bee47c5ebc7<>res://.godot/imported/tıklama.mp3-5545cff64dee1aad6c1fc9bc1846a48c.mp3str::
-::res://scenes/::1768617456
-Chapter2.tscn::PackedScene::2480683890473839035::1768609936::0::1::::<><><>0<>0<><>::uid://b0wqkjkdetd3c::::res://scripts/Chapter2Manager.gd<>uid://qf3kjtr0fvk5::::res://assets/bg/restorant.jpg<>uid://bwnt0dhxhmf6t::::res://assets/heimlich0.png
-ChapterSelection.tscn::PackedScene::7828308241251946035::1768614051::0::1::::<><><>0<>0<><>::uid://r5thekj4c2c7::::res://scripts/ChapterSelection.gd<>uid://ds3v77ggo1vuv::::res://assets/bg/bölüm-ekranı.png<>res://assets/red_button_style.tres<>uid://starassetuid::::res://assets/star.png
+::res://scenes/::1769155635
+Chapter2.tscn::PackedScene::2480683890473839035::1769161609::0::1::::<><><>0<>0<><>::uid://b0wqkjkdetd3c::::res://scripts/Chapter2Manager.gd<>uid://qf3kjtr0fvk5::::res://assets/bg/restorant.jpg<>uid://bwnt0dhxhmf6t::::res://assets/heimlich0.png<>uid://jpt358x4bvmp::::res://assets/blue_button_style.tres
+Chapter3.tscn::PackedScene::4237496253462470227::1769160688::0::1::::<><><>0<>0<><>::uid://vuf2dxtaeckr::::res://scripts/Chapter3Manager.gd<>uid://wvv00soxfues::::res://assets/chapter3/ks2.png<>res://assets/blue_button_style.tres<>uid://b1a7dohlbiiod::::res://assets/chapter3/mobile-phone.png
+ChapterSelection.tscn::PackedScene::7828308241251946035::1769161117::0::1::::<><><>0<>0<><>::uid://r5thekj4c2c7::::res://scripts/ChapterSelection.gd<>uid://ds3v77ggo1vuv::::res://assets/bg/bölüm-ekranı.png<>res://assets/red_button_style.tres<>uid://starassetuid::::res://assets/star.png
 LevelResult.tscn::PackedScene::8128254165927158759::1768609790::0::1::::<><><>0<>0<><>::uid://biia3lrubrgvj::::res://scripts/LevelResult.gd<>uid://dej7yfy2x5sjp::::res://assets/bg/menu6.png<>uid://starassetuid::::res://assets/star.png
 main.tscn::PackedScene::4516010881190197393::1768571799::0::1::::<><><>0<>0<><>::uid://2v06a3t1j5y8::::res://scripts/Main.gd<>uid://dfv6t4itx4n2k::::res://assets/bg/metro station.jpg<>res://scenes/UI.tscn<>uid://fx88wiq186x3::::res://assets/yaralı-adam.png<>uid://bs4te4mir4b3n::::res://assets/iy_cantasi.png
-MainMenu.tscn::PackedScene::6912085660731920292::1768609746::0::1::::<><><>0<>0<><>::uid://dej7yfy2x5sjp::::res://assets/bg/menu6.png<>uid://bl5vthdgfjvl8::::res://scripts/MainMenu.gd
+MainMenu.tscn::PackedScene::6912085660731920292::1769161210::0::1::::<><><>0<>0<><>::uid://dej7yfy2x5sjp::::res://assets/bg/menu6.png<>uid://bl5vthdgfjvl8::::res://scripts/MainMenu.gd<>uid://cl4a6cx6u2ktn::::res://assets/red_button_style.tres
 Treatment.tscn::PackedScene::8918321650197985271::1768617456::0::1::::<><><>0<>0<><>::uid://b4ekbjoa0a5pm::::res://scripts/TreatmentManager.gd<>uid://dfv6t4itx4n2k::::res://assets/bg/metro station.jpg<>uid://fx88wiq186x3::::res://assets/yaralı-adam.png<>uid://gn4ssd11fkd8::::res://scripts/DraggableItem.gd<>uid://cdrpnkacvkuxm::::res://assets/jel.png<>uid://c4a0qhs7247jm::::res://assets/merhem.png<>uid://6ohj4c7kirpo::::res://assets/bandaj.png<>uid://b45hpmrn8qvnd::::res://assets/mask_shader.gdshader<>uid://b4y1k2j4l5m6n::::res://scenes/UI.tscn<>uid://bqh5fxk6y18wl::::res://assets/kol/kol.png<>uid://d3uni0u1qgeuq::::res://assets/kol/kol-jel.png<>uid://ceu3wh0g7ybp4::::res://assets/kol/kol-krem.png<>uid://dybatnclcu2x1::::res://assets/kol/kol-bandaj.png<>uid://828quhw6ig5u::::res://assets/adam_bandajlı.png
 UI.tscn::PackedScene::4473040148411666523::1768571799::0::1::::<><><>0<>0<><>::res://scripts/UIManager.gd
-::res://scripts/::1768614137
+::res://scripts/::1769052693
 AudioManager.gd::GDScript::9047572800106987079::1768571799::0::1::::<>Node<><>0<>0<><>::
-Chapter2Manager.gd::GDScript::4187547903357136382::1768614093::0::1::::<>Node2D<><>0<>0<><>::
-ChapterSelection.gd::GDScript::1256308023877468112::1768614091::0::1::::<>Control<><>0<>0<><>::
+Chapter2Manager.gd::GDScript::4187547903357136382::1769161617::0::1::::<>Node2D<><>0<>0<><>::
+Chapter3Manager.gd::GDScript::1515605266843125037::1769160693::0::1::::<>Node2D<><>0<>0<><>::
+ChapterSelection.gd::GDScript::1256308023877468112::1769052207::0::1::::<>Control<><>0<>0<><>::
 DraggableItem.gd::GDScript::449763860982476791::1768615495::0::1::::<>Area2D<><>0<>0<><>::
-GameManager.gd::GDScript::8662984774563050742::1768614082::0::1::::<>Node<><>0<>0<><>::
+GameManager.gd::GDScript::8662984774563050742::1769160684::0::1::::<>Node<><>0<>0<><>::
 LevelResult.gd::GDScript::6718468526887213505::1768614095::0::1::::<>Control<><>0<>0<><>::
 Main.gd::GDScript::1940024039645273745::1768577188::0::1::::<>Node2D<><>0<>0<><>::
 MainMenu.gd::GDScript::3221738655843076227::1768614105::0::1::::<>Control<><>0<>0<><>::
